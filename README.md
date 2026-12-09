@@ -1,5 +1,3 @@
-# AR_BIOM5350_Final
-
 This is a guide to use the “base_editing_bystander_pipeline.R” to look at the bystander editing profile of the pathogenic base-editable variants you are interested in! It will also compare between the mutation type/location and allele frequency of your variants per gene. 
 
 First, make a folder (let’s name it “code”), and put the base_editing_bystander_pipeline.R, “blosum_scoring_system.txt”, “codon_table.txt”, and user_input.txt into it. 
